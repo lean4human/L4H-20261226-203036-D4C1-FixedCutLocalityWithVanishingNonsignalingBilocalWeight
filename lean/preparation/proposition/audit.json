@@ -1,0 +1,25 @@
+{
+  "clauses": [
+    {
+      "boundary_cases": "权重等于一时各项差非负且和为零，故两表相等。精度大于一时待排除区间为空。最小总方数为四。",
+      "clause": "joint-separation",
+      "conclusion": "若概率逐项支配权重乘无信号局域表，减去后除以剩余权重便得非负归一无信号表。反向由非负性直接推出。",
+      "definitions": "固定切分的两侧盒子只要求概率归一，权重计算的每侧还要求所有子集边缘与外部设置无关。",
+      "dependencies": "第八页命题七适用于每个参数向量，第九页命题十先选择可行向量，再用命题七排除跨切分乘积态。",
+      "hypotheses": "每个效应为矩阵的共轭转置乘自身且逐设置和为单位阵。态模平方和为一，跨所有切分排除乘积分解。",
+      "nonvacuity": "式十六的标志正交且自旋翻转保持模长，每个指标向量贡献其模平方的一半乘单位阵。单位范数给所需边缘。",
+      "quantifiers": "任取至少三个非比特方，先定共同维数和一个态。全体有限测量族和任意正精度两个量词在同一态之后。",
+      "scope_and_credit": "第十页第一段末两句和第二段首句来自 Li、Scholin 和 Yukun Zhang。区块可通信的模型沿用 Svetlichny 定义。",
+      "verdict": "matches"
+    }
+  ],
+  "disposition": "supported",
+  "omitted_source_clauses": [],
+  "proposal_digest": "3b2fc7f62a48daa0ca340cf830a3077b1fa993b82c018d710863661f53bf8ffc",
+  "repository": "lean4human/L4H-20261226-203036-D4C1-FixedCutLocalityWithVanishingNonsignalingBilocalWeight",
+  "reviewer_operation": "site-review-atQapBlFbm7Kls9b1upxigckt4S23zUV4T-gLpN1YCM",
+  "schema": "mathesis.paper-target-audit.v1",
+  "source_completeness_argument": "对照定理二的两个分项和第十页第二段的边缘条件，逐项检查同一见证、任意局域测量族、固定切分及权重趋零。固定测量族的局域权重达到最大值，故排除全部不低于阈值的分解等价于严格上界。",
+  "source_digest": "61620fd16661fabd7c1f6092bbc68cb91bddd02d1293884421cd7fdfd0757720",
+  "target_id": "proposition"
+}
