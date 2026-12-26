@@ -12,20 +12,6 @@
   "targets": {
     "proposition": {
       "kind": "written-result",
-      "state": "preparing",
-      "target_digest": "6fbd99c7132378fec4a52b87b5827bc6b84a05d628c288f117e30e319b5f2f32",
-      "source": {
-        "revision": "e058914523ee30f17e58a9f78d0b21e2e1e19dfe",
-        "path": "README.md",
-        "sha256": "61620fd16661fabd7c1f6092bbc68cb91bddd02d1293884421cd7fdfd0757720",
-        "authors": [
-          "Xiang Li",
-          "Oscar Scholin",
-          "Yukun Zhang"
-        ],
-        "locator": "Section 5, PDF p. 10, paragraph 1, sentences 3–4 and paragraph 2, first sentence",
-        "prior_credit": "Li, Scholin and Yukun Zhang give the common witness in Theorem 2 and its maximally mixed marginal in the discussion. Svetlichny introduced the grouped model. Yu-Xuan Zhang gives a related four-party example."
-      },
       "reading": {
         "en": {
           "statement": "For every number of parties at least four, there is a genuinely multipartite entangled finite-dimensional pure state with one qubit and equal finite dimension at the other sites, whose qubit marginal is maximally mixed. Every finite family of local positive operator-valued measurements has a Svetlichny model across that qubit cut, while finite local rank-one projective measurements on the same state can make the nonsignaling bilocal weight arbitrarily small.",
@@ -37,7 +23,45 @@
           "title": "固定切分的 Svetlichny 局域性与趋零的无信号双局域权重",
           "value": "核验同一个量子态能够严格区分两种允许不同区块响应的隐藏变量模型。"
         }
-      }
+      },
+      "review": {
+        "boundary_cases": "Different states cannot be used for the two claims. The t equals one case is equality by probability normalization. The state and the qubit cut stay fixed as the accuracy varies.",
+        "correspondence": {
+          "conclusion": "For every number of parties at least four, there is a genuinely multipartite entangled finite-dimensional pure state with one qubit and equal finite dimension at the other sites, whose qubit marginal is maximally mixed. Every finite family of local positive operator-valued measurements has a Svetlichny model across that qubit cut, while finite local rank-one projective measurements on the same state can make the nonsignaling bilocal weight arbitrarily small.",
+          "correspondence": "The dimensions, state and isolated site are fixed before the two measurement quantifiers. The named cut is forced in every deterministic or stochastic mixture for the first property. For the second property, entrywise domination by a scaled nonsignaling bilocal table is equivalent to a valid nonsignaling remainder.",
+          "definitions": "The fixed cut isolates the designated qubit. At any finite menu, the weight of the nonsignaling bilocal class is the maximum portion of the table reproducing such a model with a nonsignaling remainder.",
+          "hypotheses": "The state is a normalized complex vector. Measurement settings and outcome alphabets are finite. The fixed-cut model allows signaling inside the compound hidden group. The local weight ranges over mixtures of all cuts with nonsignaling responses inside both groups and uses a normalized nonsignaling remainder.",
+          "reviewer": "site-review-atQapBlFbm7Kls9b1upxigckt4S23zUV4T-gLpN1YCM",
+          "scope": "Section 5, PDF p. 10, paragraph 1, sentences 3–4 and paragraph 2, first sentence",
+          "source_statement": "For every number of parties at least four, there is a genuinely multipartite entangled finite-dimensional pure state with one qubit and equal finite dimension at the other sites, whose qubit marginal is maximally mixed. Every finite family of local positive operator-valued measurements has a Svetlichny model across that qubit cut, while finite local rank-one projective measurements on the same state can make the nonsignaling bilocal weight arbitrarily small."
+        },
+        "dependencies": "The earlier definitions and the cited theorem supply the hypotheses and meaning of this Discussion point.",
+        "domains": "The state is a normalized complex vector. Measurement settings and outcome alphabets are finite. The fixed-cut model allows signaling inside the compound hidden group. The local weight ranges over mixtures of all cuts with nonsignaling responses inside both groups and uses a normalized nonsignaling remainder.",
+        "evidence": {
+          "audit_sha256": "f9ca8ca6fe3676971ce619ccdb00d126e5b92529e9f129b0413936dcc2472b23",
+          "owner_pull_request": 1,
+          "proposal_sha256": "3b2fc7f62a48daa0ca340cf830a3077b1fa993b82c018d710863661f53bf8ffc"
+        },
+        "nonvacuity": "All states in the flagged Eq. (16) family have the stated marginal. Proposition 10 chooses one witness and Proposition 7 uses that same witness.",
+        "preparer": "site-publication-e058914523ee30f17e58a9f78d0b21e2e1e19dfe",
+        "reviewer": "site-review-atQapBlFbm7Kls9b1upxigckt4S23zUV4T-gLpN1YCM",
+        "source_sha256": "61620fd16661fabd7c1f6092bbc68cb91bddd02d1293884421cd7fdfd0757720",
+        "target_digest": "6fbd99c7132378fec4a52b87b5827bc6b84a05d628c288f117e30e319b5f2f32"
+      },
+      "source": {
+        "authors": [
+          "Xiang Li",
+          "Oscar Scholin",
+          "Yukun Zhang"
+        ],
+        "locator": "Section 5, PDF p. 10, paragraph 1, sentences 3–4 and paragraph 2, first sentence",
+        "path": "README.md",
+        "prior_credit": "Li, Scholin and Yukun Zhang give the common witness in Theorem 2 and its maximally mixed marginal in the discussion. Svetlichny introduced the grouped model. Yu-Xuan Zhang gives a related four-party example.",
+        "revision": "e058914523ee30f17e58a9f78d0b21e2e1e19dfe",
+        "sha256": "61620fd16661fabd7c1f6092bbc68cb91bddd02d1293884421cd7fdfd0757720"
+      },
+      "state": "ready",
+      "target_digest": "6fbd99c7132378fec4a52b87b5827bc6b84a05d628c288f117e30e319b5f2f32"
     }
   }
 }
