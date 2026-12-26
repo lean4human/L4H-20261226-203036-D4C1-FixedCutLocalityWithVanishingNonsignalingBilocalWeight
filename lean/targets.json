@@ -9,5 +9,35 @@
   "harness_revision": "2013bfc6f06d0a547d796402183209880f496026",
   "repository": "lean4human/L4H-20261226-203036-D4C1-FixedCutLocalityWithVanishingNonsignalingBilocalWeight",
   "schema": "mathesis.paper-targets.v1",
-  "targets": {}
+  "targets": {
+    "proposition": {
+      "kind": "written-result",
+      "state": "preparing",
+      "target_digest": "6fbd99c7132378fec4a52b87b5827bc6b84a05d628c288f117e30e319b5f2f32",
+      "source": {
+        "revision": "e058914523ee30f17e58a9f78d0b21e2e1e19dfe",
+        "path": "README.md",
+        "sha256": "61620fd16661fabd7c1f6092bbc68cb91bddd02d1293884421cd7fdfd0757720",
+        "authors": [
+          "Xiang Li",
+          "Oscar Scholin",
+          "Yukun Zhang"
+        ],
+        "locator": "Section 5, PDF p. 10, paragraph 1, sentences 3–4 and paragraph 2, first sentence",
+        "prior_credit": "Li, Scholin and Yukun Zhang give the common witness in Theorem 2 and its maximally mixed marginal in the discussion. Svetlichny introduced the grouped model. Yu-Xuan Zhang gives a related four-party example."
+      },
+      "reading": {
+        "en": {
+          "statement": "For every number of parties at least four, there is a genuinely multipartite entangled finite-dimensional pure state with one qubit and equal finite dimension at the other sites, whose qubit marginal is maximally mixed. Every finite family of local positive operator-valued measurements has a Svetlichny model across that qubit cut, while finite local rank-one projective measurements on the same state can make the nonsignaling bilocal weight arbitrarily small.",
+          "title": "Fixed-cut Svetlichny locality with vanishing nonsignaling bilocal weight",
+          "value": "Checks that one and the same state exhibits the strict operational separation between the two hidden response classes."
+        },
+        "zh": {
+          "statement": "对任意至少为四的参与方数，存在一个有限维真多方纠缠纯态，其中一方持有量子比特，其余各方局域维数相同，且该比特的边缘态为最大混态。任意有限族局域正算子值测量的关联均可用沿该比特切分的 Svetlichny 模型复现，但对同一态采用适当的有限局域秩一投影测量，可使无信号双局域权重任意小。",
+          "title": "固定切分的 Svetlichny 局域性与趋零的无信号双局域权重",
+          "value": "核验同一个量子态能够严格区分两种允许不同区块响应的隐藏变量模型。"
+        }
+      }
+    }
+  }
 }
